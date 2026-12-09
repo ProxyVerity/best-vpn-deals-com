@@ -72,7 +72,8 @@ a:hover {
   gap: 16px;
   min-height: 64px;
   flex-wrap: wrap;
-  padding: 12px 0;
+  padding-top: 12px;
+  padding-bottom: 12px;
 }
 
 .brand {
@@ -341,7 +342,7 @@ main {
 }
 
 .prose {
-  max-width: 760px;
+  max-width: var(--max-w);
 }
 
 .prose h2 {
