@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" fill="none">
+  <rect width="1280" height="800" fill="#18181b"/>
+  <rect x="0" y="0" width="1280" height="68" fill="#09090b"/>
+  <circle cx="48" cy="34" r="14" fill="#10b981"/>
+  <text x="76" y="42" fill="#ffffff" font-family="system-ui, sans-serif" font-size="22" font-weight="700">Privacy.com</text>
+  <text x="1220" y="40" text-anchor="end" fill="#a1a1aa" font-family="monospace" font-size="16">privacy.com</text>
+  <rect x="96" y="148" width="1088" height="520" rx="20" fill="#27272a" stroke="#3f3f46" stroke-width="2"/>
+  <text x="160" y="250" fill="#34d399" font-family="system-ui, sans-serif" font-size="18" font-weight="700" letter-spacing="2">VIRTUAL PAYMENT CARDS</text>
+  <text x="160" y="330" fill="#ffffff" font-family="system-ui, sans-serif" font-size="56" font-weight="800">Privacy.com</text>
+  <text x="160" y="395" fill="#d4d4d8" font-family="system-ui, sans-serif" font-size="26">Merchant-locked &amp; single-use virtual cards · Custom spend caps</text>
+  <rect x="160" y="456" width="260" height="58" rx="10" fill="#059669"/>
+  <text x="290" y="493" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="20" font-weight="700">Free / From $10 mo</text>
+  <rect x="444" y="456" width="260" height="58" rx="10" fill="#18181b" stroke="#3f3f46" stroke-width="2"/>
+  <text x="574" y="493" text-anchor="middle" fill="#e4e4e7" font-family="system-ui, sans-serif" font-size="19" font-weight="600">Merchant-locked</text>
+  <rect x="728" y="456" width="260" height="58" rx="10" fill="#18181b" stroke="#3f3f46" stroke-width="2"/>
+  <text x="858" y="493" text-anchor="middle" fill="#e4e4e7" font-family="system-ui, sans-serif" font-size="19" font-weight="600">US Residents</text>
+</svg>

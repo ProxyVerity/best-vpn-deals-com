@@ -14,15 +14,20 @@ const guides = (await getCollection('guides')).sort((a, b) => a.data.order - b.d
   description="Practical reviews, comparisons, and buying guides for VPNs, proxies, virtual payment cards, and privacy tools for everyday users and online teams."
 >
   <section class="hero">
-    <div class="container">
-      <h1>Practical Reviews of VPNs, Proxies &amp; Online Privacy Tools</h1>
-      <p>
-        Clear, fact-based comparisons to help you choose the right VPN, proxy setup, or privacy-friendly
-        payment tool without wading through hype.
-      </p>
-      <div class="hero-actions">
-        <a href="/reviews/" class="btn btn-primary">Browse All Reviews</a>
-        <a href="/guides/" class="btn btn-outline-light">Read Buying Guides</a>
+    <div class="container hero-grid">
+      <div>
+        <h1>Practical Reviews of VPNs, Proxies &amp; Online Privacy Tools</h1>
+        <p>
+          Clear, fact-based comparisons to help you choose the right VPN, proxy setup, or privacy-friendly
+          payment tool without wading through hype.
+        </p>
+        <div class="hero-actions">
+          <a href="/reviews/" class="btn btn-primary">Browse All Reviews</a>
+          <a href="/guides/" class="btn btn-outline-light">Read Buying Guides</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="/images/hero-network.svg" alt="Encrypted VPN, proxy, and privacy tools overview" width="480" height="320" />
       </div>
     </div>
   </section>
@@ -69,6 +74,11 @@ const guides = (await getCollection('guides')).sort((a, b) => a.data.order - b.d
       <div class="grid-2">
         {guides.map((guide) => (
           <article class="card">
+            {guide.data.image && (
+              <a href={`/guides/${guide.id}/`} class="card-thumb">
+                <img src={guide.data.image} alt={guide.data.title} loading="lazy" width="640" height="320" />
+              </a>
+            )}
             <div class="card-meta">
               <span class="badge">{guide.data.category}</span>
               <span style="font-size:0.84rem;color:var(--text-muted)">{guide.data.readTime}</span>

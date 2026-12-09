@@ -20,6 +20,7 @@ specs:
   Logging Policy: "Audited no-logs"
   Payment Options: "Card, PayPal, Bitcoin, Cash"
 kind: "listing"
+screenshot: "/shots/proton-vpn.svg"
 featured: true
 updated: 2026-12-09
 order: 20

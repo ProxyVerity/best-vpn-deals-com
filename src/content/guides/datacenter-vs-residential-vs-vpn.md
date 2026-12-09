@@ -3,6 +3,7 @@ title: "Datacenter vs Residential Proxies vs VPNs Explained"
 description: "Compare IP trust, speed, and cost across datacenter proxies, residential proxies, and consumer VPN servers."
 category: "Network Infrastructure"
 readTime: "4 min read"
+image: "/images/guide-ip-types.svg"
 updated: 2026-12-09
 order: 3
 ---

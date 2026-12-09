@@ -13,7 +13,7 @@ export async function getStaticPaths() {
 
 const { review } = Astro.props;
 const { Content } = await render(review);
-const { name, domain, url, categoryLabel, summary, pricing, bestFor, highlights, specs, kind, updated } =
+const { name, domain, url, categoryLabel, summary, pricing, bestFor, highlights, specs, kind, screenshot, updated } =
   review.data;
 ---
 
@@ -34,6 +34,13 @@ const { name, domain, url, categoryLabel, summary, pricing, bestFor, highlights,
   <section class="section">
     <div class="container review-layout">
       <div class="prose">
+        {screenshot && (
+          <figure class="shot">
+            <img src={screenshot} alt={`${name} (${domain}) homepage`} width="1280" height="800" />
+            <figcaption>{name} official website ({domain})</figcaption>
+          </figure>
+        )}
+
         <table class="spec-table">
           <tbody>
             <tr>

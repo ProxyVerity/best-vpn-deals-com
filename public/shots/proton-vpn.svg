@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" fill="none">
+  <rect width="1280" height="800" fill="#1b1340"/>
+  <rect x="0" y="0" width="1280" height="68" fill="#140e30"/>
+  <circle cx="48" cy="34" r="14" fill="#6d4aff"/>
+  <text x="76" y="42" fill="#ffffff" font-family="system-ui, sans-serif" font-size="22" font-weight="700">Proton VPN</text>
+  <text x="1220" y="40" text-anchor="end" fill="#a78bfa" font-family="monospace" font-size="16">protonvpn.com</text>
+  <rect x="96" y="148" width="1088" height="520" rx="20" fill="#251a57" stroke="#4c35a8" stroke-width="2"/>
+  <text x="160" y="250" fill="#a78bfa" font-family="system-ui, sans-serif" font-size="18" font-weight="700" letter-spacing="2">SWISS PRIVACY · OPEN SOURCE</text>
+  <text x="160" y="330" fill="#ffffff" font-family="system-ui, sans-serif" font-size="56" font-weight="800">Proton VPN</text>
+  <text x="160" y="395" fill="#ddd6fe" font-family="system-ui, sans-serif" font-size="26">Unlimited free tier · Secure Core multi-hop · Stealth protocol</text>
+  <rect x="160" y="456" width="260" height="58" rx="10" fill="#6d4aff"/>
+  <text x="290" y="493" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="20" font-weight="700">Free / ~$4.49 mo</text>
+  <rect x="444" y="456" width="260" height="58" rx="10" fill="#1b1340" stroke="#4c35a8" stroke-width="2"/>
+  <text x="574" y="493" text-anchor="middle" fill="#ddd6fe" font-family="system-ui, sans-serif" font-size="19" font-weight="600">Switzerland</text>
+  <rect x="728" y="456" width="260" height="58" rx="10" fill="#1b1340" stroke="#4c35a8" stroke-width="2"/>
+  <text x="858" y="493" text-anchor="middle" fill="#ddd6fe" font-family="system-ui, sans-serif" font-size="19" font-weight="600">Up to 10 devices</text>
+</svg>

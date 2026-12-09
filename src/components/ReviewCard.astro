@@ -6,10 +6,15 @@ interface Props {
 }
 
 const { review } = Astro.props;
-const { name, categoryLabel, tagline, pricing, bestFor } = review.data;
+const { name, categoryLabel, tagline, pricing, bestFor, screenshot } = review.data;
 ---
 
 <article class="card">
+  {screenshot && (
+    <a href={`/reviews/${review.id}/`} class="card-thumb">
+      <img src={screenshot} alt={`${name} homepage screenshot`} loading="lazy" width="640" height="400" />
+    </a>
+  )}
   <div class="card-meta">
     <span class="badge">{categoryLabel}</span>
     <span class="badge badge-deal">{pricing}</span>

@@ -3,6 +3,7 @@ title: "How to Pay for VPNs, Proxies, and SaaS Privately"
 description: "Practical ways to separate billing identity from online subscriptions using virtual cards, prepaid methods, and crypto."
 category: "Privacy & Billing"
 readTime: "4 min read"
+image: "/images/guide-payments.svg"
 updated: 2026-12-09
 order: 4
 ---

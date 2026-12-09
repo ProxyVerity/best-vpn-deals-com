@@ -19,6 +19,7 @@ specs:
   Funding Source: "US bank account or debit card"
   Team / Business Plans: "Available"
 kind: "listing"
+screenshot: "/shots/privacy-com.svg"
 featured: true
 updated: 2026-12-09
 order: 60

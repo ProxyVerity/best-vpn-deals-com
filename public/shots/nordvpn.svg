@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" fill="none">
+  <rect width="1280" height="800" fill="#0d1b2a"/>
+  <rect x="0" y="0" width="1280" height="68" fill="#09131e"/>
+  <circle cx="48" cy="34" r="14" fill="#4687ff"/>
+  <text x="76" y="42" fill="#ffffff" font-family="system-ui, sans-serif" font-size="22" font-weight="700">NordVPN</text>
+  <text x="1220" y="40" text-anchor="end" fill="#93c5fd" font-family="monospace" font-size="16">nordvpn.com</text>
+  <rect x="96" y="148" width="1088" height="520" rx="20" fill="#13263b" stroke="#2563eb" stroke-width="2"/>
+  <text x="160" y="250" fill="#60a5fa" font-family="system-ui, sans-serif" font-size="18" font-weight="700" letter-spacing="2">HIGH-SPEED GLOBAL NETWORK</text>
+  <text x="160" y="330" fill="#ffffff" font-family="system-ui, sans-serif" font-size="56" font-weight="800">NordVPN</text>
+  <text x="160" y="395" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="26">NordLynx (WireGuard) · RAM-only servers · 100+ countries</text>
+  <rect x="160" y="456" width="260" height="58" rx="10" fill="#2563eb"/>
+  <text x="290" y="493" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="20" font-weight="700">From ~$3.39 / mo</text>
+  <rect x="444" y="456" width="260" height="58" rx="10" fill="#0d1b2a" stroke="#1e40af" stroke-width="2"/>
+  <text x="574" y="493" text-anchor="middle" fill="#bfdbfe" font-family="system-ui, sans-serif" font-size="19" font-weight="600">Dedicated IP option</text>
+  <rect x="728" y="456" width="260" height="58" rx="10" fill="#0d1b2a" stroke="#1e40af" stroke-width="2"/>
+  <text x="858" y="493" text-anchor="middle" fill="#bfdbfe" font-family="system-ui, sans-serif" font-size="19" font-weight="600">Panama · Audited</text>
+</svg>

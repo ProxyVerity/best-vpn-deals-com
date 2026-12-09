@@ -20,6 +20,7 @@ specs:
   Logging Policy: "Audited no-logs"
   Payment Options: "Card, PayPal, Crypto, Cash, Vouchers"
 kind: "listing"
+screenshot: "/shots/mullvad-vpn.svg"
 featured: true
 updated: 2026-12-09
 order: 10

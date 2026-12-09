@@ -19,6 +19,7 @@ specs:
   Self-Hosting: "Supported (Docker)"
   Team Plans: "Available"
 kind: "listing"
+screenshot: "/shots/bitwarden.png"
 featured: true
 updated: 2026-12-09
 order: 50
