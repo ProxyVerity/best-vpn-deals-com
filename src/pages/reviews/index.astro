@@ -1,0 +1,47 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ReviewCard from '../../components/ReviewCard.astro';
+
+const allReviews = (await getCollection('reviews')).sort((a, b) => a.data.order - b.data.order);
+const vpnReviews = allReviews.filter((r) => r.data.category === 'vpn');
+const otherReviews = allReviews.filter((r) => r.data.category !== 'vpn');
+---
+
+<BaseLayout
+  title="All Reviews — VPNs, Privacy Tools & Online Services | Best VPN Deals"
+  description="Browse fact-based reviews of VPN providers, virtual payment cards, password managers, and adjacent online privacy services."
+>
+  <section class="page-header">
+    <div class="container">
+      <div class="breadcrumb"><a href="/">Home</a> / Reviews</div>
+      <h1>Service Reviews &amp; Directory</h1>
+      <p>
+        Structured profiles of VPNs and adjacent tools used for privacy, remote work, payments, and
+        network infrastructure.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2>VPN Providers</h2>
+      </div>
+      <div class="grid-3">
+        {vpnReviews.map((review) => <ReviewCard review={review} />)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <h2>Adjacent Tools &amp; Services</h2>
+      </div>
+      <div class="grid-3">
+        {otherReviews.map((review) => <ReviewCard review={review} />)}
+      </div>
+    </div>
+  </section>
+</BaseLayout>

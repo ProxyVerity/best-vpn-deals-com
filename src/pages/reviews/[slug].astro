@@ -1,0 +1,87 @@
+---
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ServiceLink from '../../components/ServiceLink.astro';
+
+export async function getStaticPaths() {
+  const reviews = await getCollection('reviews');
+  return reviews.map((review) => ({
+    params: { slug: review.id },
+    props: { review },
+  }));
+}
+
+const { review } = Astro.props;
+const { Content } = await render(review);
+const { name, domain, url, categoryLabel, summary, pricing, bestFor, highlights, specs, kind, updated } =
+  review.data;
+---
+
+<BaseLayout
+  title={`${name} Review — Pricing, Specs & Overview | Best VPN Deals`}
+  description={summary}
+>
+  <section class="page-header">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="/">Home</a> / <a href="/reviews/">Reviews</a> / {name}
+      </div>
+      <h1>{name} Review</h1>
+      <p>{summary}</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container review-layout">
+      <div class="prose">
+        <table class="spec-table">
+          <tbody>
+            <tr>
+              <th>Category</th>
+              <td>{categoryLabel}</td>
+            </tr>
+            <tr>
+              <th>Starting Price</th>
+              <td>{pricing}</td>
+            </tr>
+            <tr>
+              <th>Best For</th>
+              <td>{bestFor}</td>
+            </tr>
+            {Object.entries(specs).map(([key, value]) => (
+              <tr>
+                <th>{key}</th>
+                <td>{value}</td>
+              </tr>
+            ))}
+            <tr>
+              <th>Last Updated</th>
+              <td>{updated.toISOString().slice(0, 10)}</td>
+            </tr>
+          </tbody>
+        </table>
+
+        {kind === 'exchange' && (
+          <div class="notice">
+            Partner spotlight: product details and overview supplied in collaboration with {name}.
+          </div>
+        )}
+
+        <Content />
+      </div>
+
+      <aside class="sidebar-box">
+        <h3>{name} at a Glance</h3>
+        <p style="margin:0 0 12px;font-size:0.9rem;color:var(--text-muted)">
+          Official domain: <strong>{domain}</strong>
+        </p>
+        <ul class="highlights">
+          {highlights.map((item) => <li>{item}</li>)}
+        </ul>
+        <ServiceLink href={url} kind={kind} class="btn btn-primary" style="width:100%">
+          Visit {name} &rarr;
+        </ServiceLink>
+      </aside>
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,16 @@
+---
+import { getServiceLinkRel } from '../lib/links';
+
+interface Props {
+  href: string;
+  kind: 'exchange' | 'listing';
+  class?: string;
+}
+
+const { href, kind, class: className } = Astro.props;
+const rel = getServiceLinkRel(kind);
+---
+
+<a href={href} rel={rel} target="_blank" class={className}>
+  <slot />
+</a>

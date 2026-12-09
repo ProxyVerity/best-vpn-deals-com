@@ -1,0 +1,44 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const guides = (await getCollection('guides')).sort((a, b) => a.data.order - b.data.order);
+---
+
+<BaseLayout
+  title="Guides — Proxy vs VPN, Scraping & Private Payments | Best VPN Deals"
+  description="Practical guides comparing VPNs and proxies, choosing IP types for scraping, and paying for online privacy services."
+>
+  <section class="page-header">
+    <div class="container">
+      <div class="breadcrumb"><a href="/">Home</a> / Guides</div>
+      <h1>Guides &amp; Comparisons</h1>
+      <p>
+        Clear technical breakdowns on how VPNs, proxies, and privacy tools differ in practice.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid-2">
+        {guides.map((guide) => (
+          <article class="card">
+            <div class="card-meta">
+              <span class="badge">{guide.data.category}</span>
+              <span style="font-size:0.84rem;color:var(--text-muted)">{guide.data.readTime}</span>
+            </div>
+            <h3>
+              <a href={`/guides/${guide.id}/`}>{guide.data.title}</a>
+            </h3>
+            <p>{guide.data.description}</p>
+            <div class="card-footer">
+              <span>Updated {guide.data.updated.toISOString().slice(0, 10)}</span>
+              <a href={`/guides/${guide.id}/`}>Read guide &rarr;</a>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>

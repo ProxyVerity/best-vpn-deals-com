@@ -1,0 +1,104 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ReviewCard from '../components/ReviewCard.astro';
+
+const allReviews = (await getCollection('reviews')).sort((a, b) => a.data.order - b.data.order);
+const vpnReviews = allReviews.filter((r) => r.data.category === 'vpn');
+const adjacentReviews = allReviews.filter((r) => r.data.category !== 'vpn');
+const guides = (await getCollection('guides')).sort((a, b) => a.data.order - b.data.order);
+---
+
+<BaseLayout
+  title="Best VPN Deals — VPN, Proxy & Online Privacy Tools Reviews"
+  description="Practical reviews, comparisons, and buying guides for VPNs, proxies, virtual payment cards, and privacy tools for everyday users and online teams."
+>
+  <section class="hero">
+    <div class="container">
+      <h1>Practical Reviews of VPNs, Proxies &amp; Online Privacy Tools</h1>
+      <p>
+        Clear, fact-based comparisons to help you choose the right VPN, proxy setup, or privacy-friendly
+        payment tool without wading through hype.
+      </p>
+      <div class="hero-actions">
+        <a href="/reviews/" class="btn btn-primary">Browse All Reviews</a>
+        <a href="/guides/" class="btn btn-outline-light">Read Buying Guides</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>Top VPN Services</h2>
+          <p>Key specifications, pricing, and real-world trade-offs.</p>
+        </div>
+        <a href="/reviews/">View all reviews &rarr;</a>
+      </div>
+      <div class="grid-3">
+        {vpnReviews.map((review) => <ReviewCard review={review} />)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>Featured Tools &amp; Adjacent Services</h2>
+          <p>Virtual cards, privacy utilities, and infrastructure that pair with VPNs and proxies.</p>
+        </div>
+        <a href="/partners/">Submit a tool &rarr;</a>
+      </div>
+      <div class="grid-3">
+        {adjacentReviews.map((review) => <ReviewCard review={review} />)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>Guides &amp; Comparisons</h2>
+          <p>When to use a VPN, when a proxy fits better, and how to pay privately.</p>
+        </div>
+        <a href="/guides/">All guides &rarr;</a>
+      </div>
+      <div class="grid-2">
+        {guides.map((guide) => (
+          <article class="card">
+            <div class="card-meta">
+              <span class="badge">{guide.data.category}</span>
+              <span style="font-size:0.84rem;color:var(--text-muted)">{guide.data.readTime}</span>
+            </div>
+            <h3>
+              <a href={`/guides/${guide.id}/`}>{guide.data.title}</a>
+            </h3>
+            <p>{guide.data.description}</p>
+            <div class="card-footer">
+              <span>Updated {guide.data.updated.toISOString().slice(0, 10)}</span>
+              <a href={`/guides/${guide.id}/`}>Read guide &rarr;</a>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="partner-banner">
+        <div>
+          <h2>Run a VPN, Proxy, or Privacy-Focused Service?</h2>
+          <p>
+            We publish dedicated reviews and editorial spotlights for VPNs, proxy networks, virtual
+            card platforms, antidetect browsers, and hosting providers.
+          </p>
+        </div>
+        <a href="/partners/" class="btn btn-primary">Partner With Us</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

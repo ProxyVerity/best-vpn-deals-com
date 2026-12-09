@@ -1,0 +1,37 @@
+---
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+export async function getStaticPaths() {
+  const guides = await getCollection('guides');
+  return guides.map((guide) => ({
+    params: { slug: guide.id },
+    props: { guide },
+  }));
+}
+
+const { guide } = Astro.props;
+const { Content } = await render(guide);
+const { title, description, category, readTime, updated } = guide.data;
+---
+
+<BaseLayout title={`${title} | Best VPN Deals`} description={description}>
+  <section class="page-header">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="/">Home</a> / <a href="/guides/">Guides</a> / {category}
+      </div>
+      <h1>{title}</h1>
+      <p>{description}</p>
+      <div style="margin-top:12px;font-size:0.86rem;color:var(--text-muted)">
+        {readTime} &middot; Updated {updated.toISOString().slice(0, 10)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container prose">
+      <Content />
+    </div>
+  </section>
+</BaseLayout>
