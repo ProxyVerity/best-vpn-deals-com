@@ -32,6 +32,7 @@ const guides = defineCollection({
     category: z.string().min(1),
     readTime: z.string().min(1),
     image: z.string().optional(),
+    hideHeroImage: z.boolean().default(false),
     updated: z.coerce.date(),
     order: z.number().int().default(100),
   }),

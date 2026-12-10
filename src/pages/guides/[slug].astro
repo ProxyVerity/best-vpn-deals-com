@@ -12,7 +12,7 @@ export async function getStaticPaths() {
 
 const { guide } = Astro.props;
 const { Content } = await render(guide);
-const { title, description, category, readTime, image, updated } = guide.data;
+const { title, description, category, readTime, image, hideHeroImage, updated } = guide.data;
 ---
 
 <BaseLayout title={`${title} | Best VPN Deals`} description={description}>
@@ -31,7 +31,7 @@ const { title, description, category, readTime, image, updated } = guide.data;
 
   <section class="section">
     <div class="container prose">
-      {image && (
+      {image && !hideHeroImage && (
         <figure class="shot">
           <img src={image} alt={title} width="640" height="320" />
         </figure>
