@@ -78,7 +78,7 @@ Where alerts and card limits are available, configure them around this process. 
 
 Virtual cards can provide separate payment methods for different clients or purposes. Their value depends on how clearly they connect to your internal records.
 
-For example, <a href="https://pay2.house/" rel="noopener noreferrer" target="_blank">Pay2.House</a> offers virtual cards for advertising, online services and team expenses, with card and transaction management in one dashboard. It also provides an API for card issuance, funding and management.
+For example, <a href="https://pay2.house/p/2exopoiz?utm_source=proxyverity" rel="noopener noreferrer" target="_blank">Pay2.House</a> offers virtual cards for advertising, online services and team expenses, with card and transaction management in one dashboard. It also provides an API for card issuance, funding and management.
 
 Teams can use these tools alongside their client register to identify which card supports each project and review its transactions.
 
